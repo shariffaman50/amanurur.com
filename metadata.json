@@ -1,0 +1,7 @@
+{
+  "name": "Aman Urur Campaign Hub",
+  "description": "Professional campaign website for Hon. Aman Urur, candidate for Member of County Assembly (MCA), Waberi Ward, Garissa County.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
